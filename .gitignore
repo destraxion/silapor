@@ -1,0 +1,6 @@
+context/
+test/
+infra/
+.terraform/
+terraform.tfvars
+*.tfstate*
